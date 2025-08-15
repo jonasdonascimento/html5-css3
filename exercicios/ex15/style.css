@@ -1,0 +1,18 @@
+     @charset "UTF-8";
+
+        body{
+            background-color: rgb(31, 109, 48);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px
+        }
+        h1{
+            color: rgb(202, 230, 46);
+            background-color: rgb(212, 140, 30);
+        }
+        h2{
+            color: rgb(216, 219, 50);
+            background-color: rgb(192, 124, 41);
+        }
+        p{
+            text-align: justify;
+        }
